@@ -1,59 +1,51 @@
 _WIP_
 # Installation Configuration
-1. Game Version
+### 1. Game Version
+AutoID3000 is guaranteed to work with only the following game version(s):
+* Grand Theft Auto: San Andreas 1.0 US with the 1.0 US HOODLUM crack.
 
-    AutoID3000 is guaranteed to work with only the following game version(s):
-    * Grand Theft Auto: San Andreas 1.0 US with the 1.0 US HOODLUM crack.
+Note(s):
+* Only valid for the latest version of AutoID3000.
 
-    Note(s):
-    * Only valid for the latest version of AutoID3000.
+### 2. Installing Silent's ASI Loader
+Download and install [Silent's ASI Loader](https://www.gtagarage.com/mods/show.php?id=21709).
 
-2. Installing Silent's ASI Loader
+### 3. Installing Mod Loader
+Download and install [Mod Loader](https://gtaforums.com/topic/669520-mod-loader). For AutoID3000 to be able to detect that you have installed Mod Loader, it must be installed in one of the following location(s):
+* The current working directory.
+* The 'scripts' folder in the current working directory.
 
-    Download and install [Silent's ASI Loader](https://www.gtagarage.com/mods/show.php?id=21709).
+Note(s):
+* The location(s) above are sorted by priority from highest at the top to lowest at the bottom.
+* Mod Loader may be optional to install for AutoID3000, but many mods adapted to AutoID3000 will probably require it.
 
-3. Installing Mod Loader
+### 4. Installing fastman92 Limit Adjuster
+Download and install [fastman92 Limit Adjuster](https://gtaforums.com/topic/733982-fastman92-limit-adjuster). For AutoID3000 to be able to detect that you have installed fastman92 Limit Adjuster, it must be installed in one of the following location(s):
+* The current working directory.
+* The 'scripts' folder in the current working directory.
+* If Mod Loader is installed, then the "fastman92 Limit Adjuster" folder in the 'modloader' folder in the current working directory.
 
-    Download and install [Mod Loader](https://gtaforums.com/topic/669520-mod-loader).
-    For AutoID3000 to be able to detect that you have installed Mod Loader, it must be installed in one of the following location(s):
-    * The current working directory.
-    * The 'scripts' folder in the current working directory.
+Note(s):
+* The location(s) above are sorted by priority from highest at the top to lowest at the bottom.
+* fastman92 Limit Adjuster may be optional to install for AutoID3000, but many mods adapted to AutoID3000 will probably require it.
+* AutoID3000 will show a warning message if fastman92 Limit Adjuster is not detected but is required by any installed mods adapted to AutoID3000.
 
-    Note(s):
-    * The location(s) above are sorted by priority from highest at the top to lowest at the bottom.
-    * Mod Loader may be optional to install for AutoID3000, but many mods adapted to AutoID3000 will probably require it.
+### 5. Installing Open Limit Adjuster
+Download and install [Open Limit Adjuster](https://gtaforums.com/topic/736512-open-limit-adjuster). For AutoID3000 to be able to detect that you have installed Open Limit Adjuster, it must be installed in one of the following location(s):
+* The current working directory.
+* The 'scripts' folder in the current working directory.
+* If Mod Loader is installed, then the "Open Limit Adjuster" folder in the 'modloader' folder in the current working directory.
 
-4. Installing fastman92 Limit Adjuster
-
-    Download and install [fastman92 Limit Adjuster](https://gtaforums.com/topic/733982-fastman92-limit-adjuster).
-    For AutoID3000 to be able to detect that you have installed fastman92 Limit Adjuster, it must be installed in one of the following location(s):
-    * The current working directory.
-    * The 'scripts' folder in the current working directory.
-    * If Mod Loader is installed, then the "fastman92 Limit Adjuster" folder in the 'modloader' folder in the current working directory.
-
-    Note(s):
-    * The location(s) above are sorted by priority from highest at the top to lowest at the bottom.
-    * fastman92 Limit Adjuster may be optional to install for AutoID3000, but many mods adapted to AutoID3000 will probably require it.
-    * AutoID3000 will show a warning message if fastman92 Limit Adjuster is not detected but is required by any installed mods adapted to AutoID3000.
-
-5. Installing Open Limit Adjuster
-
-    Download and install [Open Limit Adjuster](https://gtaforums.com/topic/736512-open-limit-adjuster).
-    For AutoID3000 to be able to detect that you have installed Open Limit Adjuster, it must be installed in one of the following location(s):
-    * The current working directory.
-    * The 'scripts' folder in the current working directory.
-    * If Mod Loader is installed, then the "Open Limit Adjuster" folder in the 'modloader' folder in the current working directory.
-
-    Note(s):
-    * The location(s) above are sorted by priority from highest at the top to lowest at the bottom.
-    * Open Limit Adjuster is optional to install for AutoID3000, and any mods adapted to AutoID3000 will use fastman92 Limit Adjuster if Open Limit Adjuster is not detected.
+Note(s):
+* The location(s) above are sorted by priority from highest at the top to lowest at the bottom.
+* Open Limit Adjuster is optional to install for AutoID3000, and any mods adapted to AutoID3000 will use fastman92 Limit Adjuster if Open Limit Adjuster is not detected.
 
 # File Specification
 ## File Locations
 AutoID3000 will search for files having the AUID3 extension in the following location(s):
 * All of the folders in the current working directory and all of their subfolders and so on, excluding the following folder(s):
-    * The 'AutoID3000' folder in the current working directory and all of its subfolders and so on.
-    * The 'modloader' folder in the current working directory and all of its subfolders and so on.
+	* The 'AutoID3000' folder in the current working directory and all of its subfolders and so on.
+	* The 'modloader' folder in the current working directory and all of its subfolders and so on.
 * If Mod Loader is installed, then the 'modloader' folder in the current working directory and all of its subfolders and so on, with certain files and folders and all of their subfolders and so on being ignored based on the current Mod Loader configuration such as the currently-active profile, the currently-active list of ignored mods, et cetera.
 
 Note(s):
@@ -63,9 +55,9 @@ Note(s):
 An AUID3 file must contain text with the following formatting to be functional:
 1. An [AutoID3000 section](https://github.com/HzanRsxa2959/AutoID3000/wiki/AutoID3000#autoid3000-sections).
 2. One of the following:
-    * The AutoID3000 section-terminator.
-    * The end of the file.
-    * Another AutoID3000 section.
+	* The AutoID3000 section-terminator.
+	* The end of the file.
+	* Another AutoID3000 section.
 
 All the text between 1. and 2. will be processed according to the section above it.
 
@@ -76,26 +68,26 @@ Note(s):
 The name of an AUID3 file plays an important role in its function:
 * The first character is '$' (a dollar): The file will be read but no ID will be assigned to it.
 * The first character is '_' (an underscore) or '^' (a caret): A killable model ID will be assigned to the file and the following FLA value(s) will be automatically configured:
-    * `flc:`
-    * `id limits:count of killable model ids:800:10000`
+	* `flc:`
+	* `id limits:count of killable model ids:800:10000`
 * The first character is '_' (an underscore): A killable model ID will be assigned to the file and the following FLA value(s) will be automatically configured:
-    * `fla:`
-    * `@ide limits:ped models:278:1` (for each file)
-    * `flc:`
-    * `ped streaming:pedgrp peds per group:21:210`
+	* `fla:`
+	* `@ide limits:ped models:278:1` (for each file)
+	* `flc:`
+	* `ped streaming:pedgrp peds per group:21:210`
 * The first character is '^' (a caret): A killable model ID will be assigned to the file and the following FLA value(s) will be automatically configured:
-    * `fla:`
-    * `@dynamic limits:vehiclestructs:50:2500`
-    * `@ide limits:vehicle models:212:1` (for each file)
-    * `handling.cfg limits:number of standard lines:210:1` (for each file)
-    * `flb:`
-    * `car streaming:accept any id for car generator`
-    * `handling.cfg limits:apply handling.cfg patch`
-    * `special:make paintjobs work for any id`
-    * `addons:enable vehicle audio loader`
-    * `flc:`
-    * `car streaming:cargrp cars per group:23:63`
-    * `other limits:vehicle colors:128:255`
+	* `fla:`
+	* `@dynamic limits:vehiclestructs:50:2500`
+	* `@ide limits:vehicle models:212:1` (for each file)
+	* `handling.cfg limits:number of standard lines:210:1` (for each file)
+	* `flb:`
+	* `car streaming:accept any id for car generator`
+	* `handling.cfg limits:apply handling.cfg patch`
+	* `special:make paintjobs work for any id`
+	* `addons:enable vehicle audio loader`
+	* `flc:`
+	* `car streaming:cargrp cars per group:23:63`
+	* `other limits:vehicle colors:128:255`
 
 Note(s):
 * Understanding of [AutoID3000 section(s)](https://github.com/HzanRsxa2959/AutoID3000/wiki/AutoID3000#autoid3000-sections) is recommended to make better sense of the information given above.
