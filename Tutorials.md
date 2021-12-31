@@ -28,7 +28,7 @@ Download and install [fastman92 Limit Adjuster](https://gtaforums.com/topic/7339
 Note(s):
 * The location(s) above are sorted by priority from highest at the top to lowest at the bottom.
 * fastman92 Limit Adjuster may be optional to install for AutoID3000, but many mods adapted to AutoID3000 will probably require it.
-* AutoID3000 will show a warning message if fastman92 Limit Adjuster is not detected but is required by any installed mods adapted to AutoID3000.
+* AutoID3000 will show a message if fastman92 Limit Adjuster is not detected but is required by any installed mods adapted to AutoID3000.
 
 ### 5. Installing Open Limit Adjuster
 Download and install [Open Limit Adjuster](https://gtaforums.com/topic/736512-open-limit-adjuster). For AutoID3000 to be able to detect that you have installed Open Limit Adjuster, it must be installed in one of the following location(s):
@@ -59,7 +59,7 @@ An AUID3 file must contain text with the following formatting to be functional:
 	* The end of the file.
 	* Another AutoID3000 section.
 
-All the text between 1. and 2. will be processed according to the section above it.
+All the text between 1. and 2. will be processed according to the AutoID3000 section above it. Universally, each occurrence of "<_AUID3 file's name_>" will be replaced with _AUID3's ID_. AutoID3000 will show a message if _AUID3's ID_ is undefined.
 
 Note(s):
 * Text casing of the AutoID3000 section(s) does not matter.
