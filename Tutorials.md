@@ -69,7 +69,7 @@ Note(s):
 ## File Name
 The name of an AUID3 file plays an important role in its function:
 * The first character is '$' (a dollar): The file will be read but no ID will be assigned to it.
-* The first character is '$' (a dollar) or '_' (an underscore): A killable model ID will be assigned to the file and the following FLA value(s) will be automatically configured:
+* The first character is '_' (an underscore) or '^' (a caret): A killable model ID will be assigned to the file and the following FLA value(s) will be automatically configured:
     * `flc:`
     * `id limits:count of killable model ids:800:10000`
 * The first character is '_' (an underscore): A killable model ID will be assigned to the file and the following FLA value(s) will be automatically configured:
