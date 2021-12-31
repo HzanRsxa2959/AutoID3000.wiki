@@ -1,23 +1,46 @@
 # Installation Configuration
 ## Game Version
 AutoID3000 is guaranteed to work with only the following game version(s):
-* 1.0 US with the HOODLUM crack.
+* Grand Theft Auto: San Andreas 1.0 US with the 1.0 US HOODLUM crack.
 
 Note(s):
 * Only valid for the latest version of AutoID3000.
 
-## Configuring Silent's ASI Loader
+## Installing Silent's ASI Loader
 Download and install [Silent's ASI Loader](https://www.gtagarage.com/mods/show.php?id=21709).
 
-## Configuring fastman92 Limit Adjuster
-Download and install [fastman92 Limit Adjuster](http://www.fastman92.com).
-For AutoID3000 to detect that you have installed fastman92 Limit Adjuster, it must be installed in one of the following location(s):
+## Installing Mod Loader
+Download and install [Mod Loader](https://gtaforums.com/topic/669520-mod-loader).
+For AutoID3000 to be able to detect that you have installed Mod Loader, it must be installed in one of the following location(s):
 * The current working directory.
 * The 'scripts' folder in the current working directory.
-* The "fastman92 Limit Adjuster" folder in the 'modloader' folder in the current working directory.
 
-It may be optional to install for AutoID3000, but many mods adapted to AutoID3000 will probably require it.
-AutoID3000 will show a warning message if fastman92 Limit Adjuster is not installed but still used by any mods adapted to AutoID3000.
+Note(s):
+* The location(s) above are sorted by priority from highest at the top to lowest at the bottom.
+* Mod Loader may be optional to install for AutoID3000, but many mods adapted to AutoID3000 will probably require it.
+
+## Installing fastman92 Limit Adjuster
+Download and install [fastman92 Limit Adjuster](https://gtaforums.com/topic/733982-fastman92-limit-adjuster).
+For AutoID3000 to be able to detect that you have installed fastman92 Limit Adjuster, it must be installed in one of the following location(s):
+* The current working directory.
+* The 'scripts' folder in the current working directory.
+* If Mod Loader is installed, then the "fastman92 Limit Adjuster" folder in the 'modloader' folder in the current working directory.
+
+Note(s):
+* The location(s) above are sorted by priority from highest at the top to lowest at the bottom.
+* fastman92 Limit Adjuster may be optional to install for AutoID3000, but many mods adapted to AutoID3000 will probably require it.
+* AutoID3000 will show a warning message if fastman92 Limit Adjuster is not detected but is required by any installed mods adapted to AutoID3000.
+
+## Installing Open Limit Adjuster
+Download and install [Open Limit Adjuster](https://gtaforums.com/topic/736512-open-limit-adjuster).
+For AutoID3000 to be able to detect that you have installed Open Limit Adjuster, it must be installed in one of the following location(s):
+* The current working directory.
+* The 'scripts' folder in the current working directory.
+* If Mod Loader is installed, then the "Open Limit Adjuster" folder in the 'modloader' folder in the current working directory.
+
+Note(s):
+* The location(s) above are sorted by priority from highest at the top to lowest at the bottom.
+* Open Limit Adjuster is optional to install for AutoID3000, and any mods adapted to AutoID3000 will use fastman92 Limit Adjuster if Open Limit Adjuster is not detected.
 
 # File Specification
 ## File Locations
