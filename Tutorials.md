@@ -1,15 +1,19 @@
+_WIP_
 # Installation Configuration
-## Game Version
+1. Game Version
+
 AutoID3000 is guaranteed to work with only the following game version(s):
 * Grand Theft Auto: San Andreas 1.0 US with the 1.0 US HOODLUM crack.
 
 Note(s):
 * Only valid for the latest version of AutoID3000.
 
-## Installing Silent's ASI Loader
+2. Installing Silent's ASI Loader
+
 Download and install [Silent's ASI Loader](https://www.gtagarage.com/mods/show.php?id=21709).
 
-## Installing Mod Loader
+3. Installing Mod Loader
+
 Download and install [Mod Loader](https://gtaforums.com/topic/669520-mod-loader).
 For AutoID3000 to be able to detect that you have installed Mod Loader, it must be installed in one of the following location(s):
 * The current working directory.
@@ -19,7 +23,8 @@ Note(s):
 * The location(s) above are sorted by priority from highest at the top to lowest at the bottom.
 * Mod Loader may be optional to install for AutoID3000, but many mods adapted to AutoID3000 will probably require it.
 
-## Installing fastman92 Limit Adjuster
+4. Installing fastman92 Limit Adjuster
+
 Download and install [fastman92 Limit Adjuster](https://gtaforums.com/topic/733982-fastman92-limit-adjuster).
 For AutoID3000 to be able to detect that you have installed fastman92 Limit Adjuster, it must be installed in one of the following location(s):
 * The current working directory.
@@ -31,7 +36,8 @@ Note(s):
 * fastman92 Limit Adjuster may be optional to install for AutoID3000, but many mods adapted to AutoID3000 will probably require it.
 * AutoID3000 will show a warning message if fastman92 Limit Adjuster is not detected but is required by any installed mods adapted to AutoID3000.
 
-## Installing Open Limit Adjuster
+5. Installing Open Limit Adjuster
+
 Download and install [Open Limit Adjuster](https://gtaforums.com/topic/736512-open-limit-adjuster).
 For AutoID3000 to be able to detect that you have installed Open Limit Adjuster, it must be installed in one of the following location(s):
 * The current working directory.
@@ -92,10 +98,7 @@ The name of an AUID3 file plays an important role in its function:
     * `other limits:vehicle colors:128:255`
 
 Note(s):
-* Understanding of [AutoID3000 section(s)](https://github.com/HzanRsxa2959/AutoID3000/wiki/AutoID3000#autoid3000-sections) is recommended to make better sense of the information given below.
+* Understanding of [AutoID3000 section(s)](https://github.com/HzanRsxa2959/AutoID3000/wiki/AutoID3000#autoid3000-sections) is recommended to make better sense of the information given above.
 * Text casing of the file's name matters.
 
 # AutoID3000 Sections
-
-
-_WIP_
