@@ -12,15 +12,15 @@ Download and install [Silent's ASI Loader](https://www.gtagarage.com/mods/show.p
 
 ### 3\. Installing AutoID3000
 Download [AutoID3000](https://gtaforums.com/topic/979214-asi-autoid3000).
-Install it by placing the '#AutoID3000.asi' file in the game directory.
+Install it by placing the '#AutoID3000.asi' file in the game folder.
 
 Note(s):
-* AutoID3000 must be installed in the game directory; any other method may result in errors.
+* AutoID3000 must be installed in the game folder; any other method may result in errors.
 
 ### 4\. Installing Mod Loader
 Download and install [Mod Loader](https://gtaforums.com/topic/669520-mod-loader). For AutoID3000 to be able to detect that you have installed Mod Loader, it must be installed in one of the following location(s):
-* The game directory.
-* The 'scripts' folder in the game directory.
+* The game folder.
+* The 'scripts' folder in the game folder.
 
 Note(s):
 * The location(s) above are sorted by priority from highest at the top to lowest at the bottom.
@@ -28,9 +28,9 @@ Note(s):
 
 ### 5\. Installing fastman92 Limit Adjuster
 Download and install [fastman92 Limit Adjuster](https://gtaforums.com/topic/733982-fastman92-limit-adjuster). For AutoID3000 to be able to detect that you have installed fastman92 Limit Adjuster, it must be installed in one of the following location(s):
-* The game directory.
-* The 'scripts' folder in the game directory.
-* If Mod Loader is installed, then the "fastman92 Limit Adjuster" folder in the 'modloader' folder in the game directory.
+* The game folder.
+* The 'scripts' folder in the game folder.
+* If Mod Loader is installed, then the "fastman92 Limit Adjuster" folder in the 'modloader' folder in the game folder.
 
 Note(s):
 * The location(s) above are sorted by priority from highest at the top to lowest at the bottom.
@@ -39,9 +39,9 @@ Note(s):
 
 ### 6\. Installing Open Limit Adjuster
 Download and install [Open Limit Adjuster](https://gtaforums.com/topic/736512-open-limit-adjuster). For AutoID3000 to be able to detect that you have installed Open Limit Adjuster, it must be installed in one of the following location(s):
-* The game directory.
-* The 'scripts' folder in the game directory.
-* If Mod Loader is installed, then the "Open Limit Adjuster" folder in the 'modloader' folder in the game directory.
+* The game folder.
+* The 'scripts' folder in the game folder.
+* If Mod Loader is installed, then the "Open Limit Adjuster" folder in the 'modloader' folder in the game folder.
 
 Note(s):
 * The location(s) above are sorted by priority from highest at the top to lowest at the bottom.
@@ -50,10 +50,10 @@ Note(s):
 # File Specification
 ## File Locations
 AutoID3000 will search for files having the AUID3 extension in the following location(s):
-* All of the folders in the game directory and all of their subfolders and so on, excluding the following folder(s):
-	* The 'AutoID3000' folder in the game directory and all of its subfolders and so on.
-	* The 'modloader' folder in the game directory and all of its subfolders and so on.
-* If Mod Loader is installed, then the 'modloader' folder in the game directory and all of its subfolders and so on, with certain files and folders and all of their subfolders and so on being ignored based on the current Mod Loader configuration such as the currently-active profile, the currently-active list of ignored mods, et cetera.
+* All of the folders in the game folder and all of their subfolders and so on, excluding the following folder(s):
+	* The 'AutoID3000' folder in the game folder and all of its subfolders and so on.
+	* The 'modloader' folder in the game folder and all of its subfolders and so on.
+* If Mod Loader is installed, then the 'modloader' folder in the game folder and all of its subfolders and so on, with certain files and folders and all of their subfolders and so on being ignored based on the current Mod Loader configuration such as the currently-active profile, the currently-active list of ignored mods, et cetera.
 
 Note(s):
 * Text casing of the file's extension does not matter.
