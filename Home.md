@@ -48,7 +48,7 @@ Note(s):
 * Open Limit Adjuster is optional to install for AutoID3000, and any mods adapted to AutoID3000 will use fastman92 Limit Adjuster if Open Limit Adjuster is not detected.
 
 # File Specification
-## File Locations
+## File Search
 AutoID3000 will search for files having the AUID3 extension in the following location(s):
 * All of the folders in the game folder and all of their subfolders and so on, excluding the following folder(s):
 	* The 'AutoID3000' folder in the game folder and all of its subfolders and so on.
@@ -97,7 +97,7 @@ The name of an AUID3 file plays an important role in its function:
 	* `other limits:vehicle colors:128:255`
 
 Note(s):
-* Understanding of [AutoID3000 section(s)](https://github.com/HzanRsxa2959/AutoID3000/wiki/AutoID3000#autoid3000-sections) is recommended to make better sense of the information given above.
+* An understanding of [AutoID3000 section(s)](https://github.com/HzanRsxa2959/AutoID3000/wiki/AutoID3000#autoid3000-sections) is recommended to make better sense of the information given above.
 * Text casing of the file's name matters.
 
 # AutoID3000 Sections
