@@ -1,15 +1,78 @@
+# Installation Configuration
+## Game Version
+AutoID3000 is guaranteed to work with only the following game version(s):
+* 1.0 US with the HOODLUM crack.
+
+Note(s):
+* Only valid for the latest version of AutoID3000.
+
+## Configuring Silent's ASI Loader
+Download and install [Silent's ASI Loader](https://www.gtagarage.com/mods/show.php?id=21709).
+
+## Configuring fastman92 Limit Adjuster
+Download and install [fastman92 Limit Adjuster](http://www.fastman92.com).
+For AutoID3000 to detect that you have installed fastman92 Limit Adjuster, it must be installed in one of the following location(s):
+* The current working directory.
+* The 'scripts' folder in the current working directory.
+* The "fastman92 Limit Adjuster" folder in the 'modloader' folder in the current working directory.
+
+It may be optional to install for AutoID3000, but many mods adapted to AutoID3000 will probably require it.
+AutoID3000 will show a warning message if fastman92 Limit Adjuster is not installed but still used by any mods adapted to AutoID3000.
+
 # File Specification
-AutoID3000 will search for files having the AUID3 extension in the following locations:
-* All of the folders in the current working directory and all of their subfolders and so on, excluding:
+## File Locations
+AutoID3000 will search for files having the AUID3 extension in the following location(s):
+* All of the folders in the current working directory and all of their subfolders and so on, excluding the following folder(s):
     * The 'AutoID3000' folder in the current working directory and all of its subfolders and so on.
     * The 'modloader' folder in the current working directory and all of its subfolders and so on.
-* If Mod Loader is installed, then the 'modloader' folder in the current working directory and all of its subfolders and so on, with certain files and subfolders and all of their subfolders and so on being ignored based on the current Mod Loader configuration such as the currently-active profile, the currently-active list of ignored mods, et cetera.
+* If Mod Loader is installed, then the 'modloader' folder in the current working directory and all of its subfolders and so on, with certain files and folders and all of their subfolders and so on being ignored based on the current Mod Loader configuration such as the currently-active profile, the currently-active list of ignored mods, et cetera.
 
+Note(s):
+* Text casing of the file's extension does not matter.
+
+## File Format
 An AUID3 file must contain text with the following formatting to be functional:
-* An [AutoID3000 section](https://github.com/HzanRsxa2959/AutoID3000/wiki/AutoID3000#autoid3000-sections).
-* One of the following:
+1. An [AutoID3000 section](https://github.com/HzanRsxa2959/AutoID3000/wiki/AutoID3000#autoid3000-sections).
+2. One of the following:
     * The AutoID3000 section-terminator.
     * The end of the file.
-    * Another [AutoID3000 section](https://github.com/HzanRsxa2959/AutoID3000/wiki/AutoID3000#autoid3000-sections).
+    * Another AutoID3000 section.
+
+All the text between 1. and 2. will be processed according to the section above it.
+
+Note(s):
+* Text casing of the AutoID3000 section(s) does not matter.
+
+## File Name
+The name of an AUID3 file plays an important role in its function:
+* The first character is '$' (a dollar): The file will be read but no ID will be assigned to it.
+* The first character is '$' (a dollar) or '_' (an underscore): A killable model ID will be assigned to the file and the following FLA value(s) will be automatically configured:
+    * `flc:`
+    * `id limits:count of killable model ids:800:10000`
+* The first character is '_' (an underscore): A killable model ID will be assigned to the file and the following FLA value(s) will be automatically configured:
+    * `fla:`
+    * `@ide limits:ped models:278:1` (for each file)
+    * `flc:`
+    * `ped streaming:pedgrp peds per group:21:210`
+* The first character is '^' (a caret): A killable model ID will be assigned to the file and the following FLA value(s) will be automatically configured:
+    * `fla:`
+    * `@dynamic limits:vehiclestructs:50:2500`
+    * `@ide limits:vehicle models:212:1` (for each file)
+    * `handling.cfg limits:number of standard lines:210:1` (for each file)
+    * `flb:`
+    * `car streaming:accept any id for car generator`
+    * `handling.cfg limits:apply handling.cfg patch`
+    * `special:make paintjobs work for any id`
+    * `addons:enable vehicle audio loader`
+    * `flc:`
+    * `car streaming:cargrp cars per group:23:63`
+    * `other limits:vehicle colors:128:255`
+
+Note(s):
+* Understanding of [AutoID3000 section(s)](https://github.com/HzanRsxa2959/AutoID3000/wiki/AutoID3000#autoid3000-sections) is recommended to make better sense of the information given below.
+* Text casing of the file's name matters.
 
 # AutoID3000 Sections
+
+
+_WIP_
