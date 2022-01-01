@@ -80,16 +80,16 @@ Note(s):
 
 ## File Name
 The name of an AUID3 file plays an important role in its function:
-* The first character is '$' (a dollar): The file will be read but no ID will be assigned to it.
-* The first character is '_' (an underscore) or '^' (a caret): A killable model ID will be assigned to the file and the following FLA value(s) will be automatically configured:
+* The first character is '$' (a dollar): The file will be ignored.
+* The first character is '_' (an underscore) or '^' (a caret): A killable model ID will be assigned to the file's name and the following FLA value(s) will be automatically configured:
 	* `flc:`
 	* `id limits:count of killable model ids:800:10000`
-* The first character is '_' (an underscore): A killable model ID will be assigned to the file and the following FLA value(s) will be automatically configured:
+* The first character is '_' (an underscore): A killable model ID will be assigned to the file's name and the following FLA value(s) will be automatically configured:
 	* `fla:`
 	* `@ide limits:ped models:278:1` (for each file)
 	* `flc:`
 	* `ped streaming:pedgrp peds per group:21:210`
-* The first character is '^' (a caret): A killable model ID will be assigned to the file and the following FLA value(s) will be automatically configured:
+* The first character is '^' (a caret): A killable model ID will be assigned to the file's name and the following FLA value(s) will be automatically configured:
 	* `fla:`
 	* `@dynamic limits:vehiclestructs:50:2500`
 	* `@ide limits:vehicle models:212:1` (for each file)
