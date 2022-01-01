@@ -86,9 +86,9 @@ No ID will be assigned to to the file's name and no FLA value(s) will be automat
 A killable model ID will be assigned to the file's name and the following FLA value(s) will be automatically configured:
 * `flc:`
 * `id limits:count of killable model ids:800:10000`
+
 ### The first character is '_' (an underscore)
 A killable model ID will be assigned to the file's name and the following FLA value(s) will be automatically configured:
-
 * `fla:`
 * `@ide limits:ped models:278:1` (for each file)
 * `flc:`
@@ -108,6 +108,21 @@ A killable model ID will be assigned to the file's name and the following FLA va
 * `flc:`
 * `car streaming:cargrp cars per group:23:63`
 * `other limits:vehicle colors:128:255`
+
+    ### The second character is 'b'
+    The following FLA value(s) will be automatically configured:
+    * `fla:`
+    * `handling.cfg limits:number of bike lines:13:1` (for each file)
+
+    ### The second character is 'f'
+    The following FLA value(s) will be automatically configured:
+    * `fla:`
+    * `handling.cfg limits:number of flying lines:24:1` (for each file)
+
+    ### The second character is 'w'
+    The following FLA value(s) will be automatically configured:
+    * `fla:`
+    * `handling.cfg limits:number of boat lines:12:1 (for each file)`
 
 Note(s):
 * An understanding of [AutoID3000 section(s)](https://github.com/HzanRsxa2959/AutoID3000/wiki/AutoID3000#autoid3000-sections) is recommended to make better sense of the automatically-configured FLA value(s) provided above.
