@@ -97,7 +97,7 @@ The name of an AUID3 file plays an important role in its function:
 	* `other limits:vehicle colors:128:255`
 
 Note(s):
-* An understanding of [AutoID3000 section(s)](https://github.com/HzanRsxa2959/AutoID3000/wiki/AutoID3000#autoid3000-sections) is recommended to make better sense of the information provided above.
+* An understanding of [AutoID3000 section(s)](https://github.com/HzanRsxa2959/AutoID3000/wiki/AutoID3000#autoid3000-sections) is recommended to make better sense of the automatically-configured FLA value(s) provided above.
 * Text casing of the file's name matters.
 
 # AutoID3000 Sections
