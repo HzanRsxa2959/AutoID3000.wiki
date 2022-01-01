@@ -80,28 +80,34 @@ Note(s):
 
 ## File Name
 The name of an AUID3 file plays an important role in its function:
-* The first character is '$' (a dollar): No ID will be assigned to to the file's name and no FLA value(s) will be automatically configured.
-* The first character is '_' (an underscore) or '^' (a caret): A killable model ID will be assigned to the file's name and the following FLA value(s) will be automatically configured:
-	* `flc:`
-	* `id limits:count of killable model ids:800:10000`
-* The first character is '_' (an underscore): A killable model ID will be assigned to the file's name and the following FLA value(s) will be automatically configured:
-	* `fla:`
-	* `@ide limits:ped models:278:1` (for each file)
-	* `flc:`
-	* `ped streaming:pedgrp peds per group:21:210`
-* The first character is '^' (a caret): A killable model ID will be assigned to the file's name and the following FLA value(s) will be automatically configured:
-	* `fla:`
-	* `@dynamic limits:vehiclestructs:50:2500`
-	* `@ide limits:vehicle models:212:1` (for each file)
-	* `handling.cfg limits:number of standard lines:210:1` (for each file)
-	* `flb:`
-	* `car streaming:accept any id for car generator`
-	* `handling.cfg limits:apply handling.cfg patch`
-	* `special:make paintjobs work for any id`
-	* `addons:enable vehicle audio loader`
-	* `flc:`
-	* `car streaming:cargrp cars per group:23:63`
-	* `other limits:vehicle colors:128:255`
+## The first character is '$' (a dollar)
+No ID will be assigned to to the file's name and no FLA value(s) will be automatically configured.
+## The first character is '_' (an underscore) or '^' (a caret)
+A killable model ID will be assigned to the file's name and the following FLA value(s) will be automatically configured:
+* `flc:`
+* `id limits:count of killable model ids:800:10000`
+### The first character is '_' (an underscore)
+A killable model ID will be assigned to the file's name and the following FLA value(s) will be automatically configured:
+
+* `fla:`
+* `@ide limits:ped models:278:1` (for each file)
+* `flc:`
+* `ped streaming:pedgrp peds per group:21:210`
+
+### The first character is '^' (a caret)
+A killable model ID will be assigned to the file's name and the following FLA value(s) will be automatically configured:
+* `fla:`
+* `@dynamic limits:vehiclestructs:50:2500`
+* `@ide limits:vehicle models:212:1` (for each file)
+* `handling.cfg limits:number of standard lines:210:1` (for each file)
+* `flb:`
+* `car streaming:accept any id for car generator`
+* `handling.cfg limits:apply handling.cfg patch`
+* `special:make paintjobs work for any id`
+* `addons:enable vehicle audio loader`
+* `flc:`
+* `car streaming:cargrp cars per group:23:63`
+* `other limits:vehicle colors:128:255`
 
 Note(s):
 * An understanding of [AutoID3000 section(s)](https://github.com/HzanRsxa2959/AutoID3000/wiki/AutoID3000#autoid3000-sections) is recommended to make better sense of the automatically-configured FLA value(s) provided above.
