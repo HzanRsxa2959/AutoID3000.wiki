@@ -16,6 +16,13 @@ Install it by placing the '#AutoID3000.asi' file in the game folder.
 
 Note(s):
 * AutoID3000 must be installed in the game folder; any other method may result in errors.
+* Whenever the game starts with AutoID3000 installed, a folder named 'AutoID3000' will be created in the game directory, containing the following subfolder(s):
+    * 'backups': Contains the file(s) of integrated mod(s), temporarily backed-up before being modified.
+    * 'logs': Contains many log files with information that may be useful for debugging.
+    * 'storage': Contains the file(s) of integrated mod(s), permanently backed-up before being modified.
+
+    And the following file(s):
+    * 'uninstall.bat': A Windows Batch script that will give instructions on how to uninstall AutoID3000.
 
 ### 4\. Installing Mod Loader
 Download and install [Mod Loader](https://gtaforums.com/topic/669520-mod-loader). For AutoID3000 to be able to detect that you have installed Mod Loader, it must be installed in one of the following location(s):
