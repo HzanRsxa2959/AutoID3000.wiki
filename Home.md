@@ -24,7 +24,7 @@ Note(s):
     And the following file(s):
     * 'uninstall.bat': A Windows Batch script that will give instructions on how to uninstall AutoID3000.
 
-### 4\. Installing Mod Loader
+### 4\. Installing Mod Loader (Optional)
 Download and install [Mod Loader](https://gtaforums.com/topic/669520-mod-loader). For AutoID3000 to be able to detect that you have installed Mod Loader, it must be installed in one of the following location(s):
 * The game folder.
 * The 'scripts' folder in the game folder.
@@ -33,7 +33,7 @@ Note(s):
 * The location(s) above are sorted by priority from highest at the top to lowest at the bottom.
 * Mod Loader may be optional to install for AutoID3000, but many mods adapted to AutoID3000 will probably require it.
 
-### 5\. Installing fastman92 Limit Adjuster
+### 5\. Installing fastman92 Limit Adjuster (Optional)
 Download and install [fastman92 Limit Adjuster](https://gtaforums.com/topic/733982-fastman92-limit-adjuster). For AutoID3000 to be able to detect that you have installed fastman92 Limit Adjuster, it must be installed in one of the following location(s):
 * The game folder.
 * The 'scripts' folder in the game folder.
@@ -44,7 +44,7 @@ Note(s):
 * fastman92 Limit Adjuster may be optional to install for AutoID3000, but many mods adapted to AutoID3000 will probably require it.
 * AutoID3000 will show a message if fastman92 Limit Adjuster is not detected but is required by any installed mods adapted to AutoID3000.
 
-### 6\. Installing Open Limit Adjuster
+### 6\. Installing Open Limit Adjuster (Optional)
 Download and install [Open Limit Adjuster](https://gtaforums.com/topic/736512-open-limit-adjuster). For AutoID3000 to be able to detect that you have installed Open Limit Adjuster, it must be installed in one of the following location(s):
 * The game folder.
 * The 'scripts' folder in the game folder.
