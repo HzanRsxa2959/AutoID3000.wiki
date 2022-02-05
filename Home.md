@@ -140,3 +140,63 @@ Note(s):
 * It is recommended to not use any special characters such as !"#$%&'()*+,-./:;<=>?@[\]^_`{|}~ in an AUID3 file's name unless instructed otherwise because such characters, presently or in the future, can be reserved for special cases as shown above.
 
 # AutoID3000 Sections
+
+# Mod Loader Support
+The following methods are available as of now for your mod to add Mod Loader support:
+1. Regular
+2. Extension
+3. Folder
+Note(s):
+* Every method enforces priority unless specified other.
+* All the methods above can be combined by the mod-maker, user or both
+
+## Regular
+Does not enforce priority. To use this, do not follow any of the other methods.
+
+## Extension
+The files must have an extension that is prefixed with "**\_ml\_**", e.g., with names such as "**modfile1._ml_modext1**", "**modfile1._ml_modext1**", "**modfile1._ml_modext2**" etc.
+
+## Folder
+The files must be inside a folder named "**\_modloader\_**", e.g., with paths such as "**\_modloader\_/modfile1.modext1**", "**\_modloader\_/modfile2.modext1**", "**\_modloader\_/modfile1.modext2**" etc.
+
+Here is a CLEO script that counts all the INI files inside Mod Loader:
+```
+{$CLEO .cs}
+
+32@ = 0
+
+if 0AA2: 0@ = load_dynamic_library "AutoID3000ML.dll" //load the library
+then
+    0AA3: free_dynamic_library 0@
+    if 0AA4: 1@ = get_dynamic_library_procedure "getFiles" library 0@ //const char ** getFiles(const char *extension, int *amount)
+    then
+        0AC7: 2@ = var 2@ pointer //get a pointer to pass for amount of files
+        0AA7: call_function_return 1@ num_params 2 pop 2 2@ ".ini" 3@ //remember: parameters are reversed in CLEO
+        //3@ now contains a pointer to an array of pointers to path of every file with extension ".ini"
+        if 2@ > 0
+        then
+            2@-- //make zero-indexed for array
+            for 4@ = 0 to 2@ //loop over all found files
+                0A8E: 5@ = 4@ + 0x4 //size of pointer
+                0A8D: 5@ = read_memory 5@ size 4 virtual_protect 0 //get const char * from const char **
+                //5@ now contains a string pointer to the path of the file
+                //the path is relative to the game directory
+                if 0A9A: 6@ = open_file 5@ mode "rt" //try to open the file
+                then
+                    //read the file or something
+                    32@++
+                    0A9B: close_file 6@ //close it when done
+                end
+            end
+        else
+            //none found
+        end
+    end
+else
+    //not installed
+end
+
+0ACE: show_formatted_text_box "Found %d files." 32@
+
+0A93: terminate_this_custom_script
+```
