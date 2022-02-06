@@ -163,7 +163,7 @@ The files must be inside a folder named "**\_modloader\_**", e.g., with paths su
 
 ## Working
 Before Mod Loader starts, AutoID3000 copies the file **./AutoID3000/AutoID3000ML.dll** to the **./modloader/.data/plugin/gta3** folder if it doesn't exist or is different.
-Then, it catches all that Mod Loader has found and files generates a list of them all- until the game loads, at which point it stops.
+Then, it catches all files that Mod Loader has found and generates a list of them all- until the game loads, at which point it stops.
 Afterwards, this list can be used by any mod through [exports](https://github.com/HzanRsxa2959/AutoID3000/wiki/Home/#exports).
 
 ## Exports
