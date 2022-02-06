@@ -143,9 +143,10 @@ Note(s):
 
 # Mod Loader Support
 The following methods are available as of now for your mod to add Mod Loader support:
-1. Regular
-2. Extension
-3. Folder
+1. [Regular](https://github.com/HzanRsxa2959/AutoID3000/wiki/Home/_edit#regular)
+2. [Extension](https://github.com/HzanRsxa2959/AutoID3000/wiki/Home/_edit#extension)
+3. [Folder](https://github.com/HzanRsxa2959/AutoID3000/wiki/Home/_edit#folder)
+
 Note(s):
 * Every method enforces priority unless specified other.
 * All the methods above can be combined by the mod-maker, user or both
@@ -159,6 +160,17 @@ The files must have an extension that is prefixed with "**\_ml\_**", e.g., with 
 ## Folder
 The files must be inside a folder named "**\_modloader\_**", e.g., with paths such as "**\_modloader\_/modfile1.modext1**", "**\_modloader\_/modfile2.modext1**", "**\_modloader\_/modfile1.modext2**" etc.
 
+## Working
+Before Mod Loader starts, AutoID3000 copies the file **./AutoID3000/AutoID3000ML.dll** to the **./modloader/.data/plugin/gta3** folder if it doesn't exist or is different.
+Then, 
+
+## Exports
+```const char **getFiles(const char *extension, int *amount)```
+```void getStem(const char *path, char *stem)``` Get stem (filename without extension) from path.
+```void getParent(const char *path, char *parent)``` Get parent path from path.
+
+## Examples
+## CLEO
 Here is a CLEO script that counts all the INI files inside Mod Loader:
 ```
 {$CLEO .cs}
@@ -200,3 +212,9 @@ end
 
 0A93: terminate_this_custom_script
 ```
+
+## MoonLoader
+Call these functions at **main** or later.
+
+## ASI
+Call these functions at **Events::initGameEvent.after** or later.
