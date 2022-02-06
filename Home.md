@@ -79,7 +79,7 @@ Note(s):
 * Text casing of the AutoID3000 section(s) does not matter.
 
 ## File Name
-The name of an AUID3 file plays an important role in its function:
+The name of an AUID3 file plays an important role in its functioning:
 
 ## The first character is '$' (a dollar)
 No ID will be assigned to to the file's name and no FLA value(s) will be automatically configured.
@@ -143,12 +143,13 @@ Note(s):
 
 # Mod Loader Support
 The following methods are available as of now for your mod to add Mod Loader support:
-1. [Regular](https://github.com/HzanRsxa2959/AutoID3000/wiki/Home/_edit#regular)
-2. [Extension](https://github.com/HzanRsxa2959/AutoID3000/wiki/Home/_edit#extension)
-3. [Folder](https://github.com/HzanRsxa2959/AutoID3000/wiki/Home/_edit#folder)
+1. [Regular](https://github.com/HzanRsxa2959/AutoID3000/wiki/Home/#regular)
+2. [Extension](https://github.com/HzanRsxa2959/AutoID3000/wiki/Home/#extension)
+3. [Folder](https://github.com/HzanRsxa2959/AutoID3000/wiki/Home/#folder)
 
 Note(s):
 * Every method enforces priority unless specified otherwise.
+* To minimize conflict between extensions, it is highly recommended a unique one for your mod's custom files.
 * All the methods above can be combined by the mod-maker, user or both
 
 ## Regular
@@ -162,9 +163,8 @@ The files must be inside a folder named "**\_modloader\_**", e.g., with paths su
 
 ## Working
 Before Mod Loader starts, AutoID3000 copies the file **./AutoID3000/AutoID3000ML.dll** to the **./modloader/.data/plugin/gta3** folder if it doesn't exist or is different.
-Then, it generates a list of all files that Mod Loader has found.
-Until the game loads, at which point it stops.
-This list can then be used by any mod through [exports](https://github.com/HzanRsxa2959/AutoID3000/wiki/Home/_edit#exports).
+Then, it catches all that Mod Loader has found and files generates a list of them all- until the game loads, at which point it stops.
+Afterwards, this list can be used by any mod through [exports](https://github.com/HzanRsxa2959/AutoID3000/wiki/Home/#exports).
 
 ## Exports
 * ```const char **getFiles(const char *extension, int *amount)``` Get pointer to and size of array to pointers to paths of all files with given extension. Utilized caching, so there shouldn't too much of an issue with performance.
@@ -173,7 +173,7 @@ This list can then be used by any mod through [exports](https://github.com/HzanR
 
 ## Examples
 ## CLEO
-Here is a CLEO script that counts all the INI files inside Mod Loader:
+Here is a CLEO script that counts all INI files inside Mod Loader by opening them for reading:
 ```
 {$CLEO .cs}
 
