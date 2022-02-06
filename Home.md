@@ -82,14 +82,14 @@ Note(s):
 The name of an AUID3 file plays an important role in its functioning:
 
 ## The first character is '$' (a dollar)
-No ID will be assigned to to the file's name and no FLA value(s) will be automatically configured.
+No ID will be assigned to to the file's name and no FLA values will be automatically configured.
 
-## The first character is '_' (an underscore) or '^' (a caret)
+## The first character is '\_' (an underscore) or '^' (a caret)
 A killable model ID will be assigned to the file's name and the following FLA value(s) will be automatically configured:
 * `flc:`
 * `id limits:count of killable model ids:800:10000`
 
-### The first character is '_' (an underscore)
+### The first character is '\_' (an underscore)
 A killable model ID will be assigned to the file's name and the following FLA value(s) will be automatically configured:
 * `fla:`
 * `@ide limits:ped models:278:1` (for each file)
@@ -137,7 +137,7 @@ A weapon type ID will be assigned to the file's name and the following FLA value
 Note(s):
 * An understanding of [AutoID3000 section(s)](https://github.com/HzanRsxa2959/AutoID3000/wiki/AutoID3000#autoid3000-sections) is recommended to make better sense of the automatically-configured FLA value(s) provided above.
 * Text casing of the file's name matters.
-* It is recommended to not use any special characters such as !"#$%&'()*+,-./:;<=>?@[\]^_`{|}~ in an AUID3 file's name unless instructed otherwise because such characters, presently or in the future, can be reserved for special cases as shown above.
+* It is recommended to not use any special characters such as **!"#$%&'()\*+,-\./:;<=>?@[\\]^\_\`{|}~** in an AUID3 file's name unless instructed otherwise because such characters, presently or in the future, can be reserved for special cases as shown above.
 
 # AutoID3000 Sections
 
