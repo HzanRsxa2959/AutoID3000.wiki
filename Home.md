@@ -149,8 +149,8 @@ The following methods are available as of now for your mod to add Mod Loader sup
 
 Note(s):
 * Every method enforces priority unless specified otherwise.
-* To minimize conflict between extensions, it is highly recommended a unique one for your mod's custom files.
-* All the methods above can be combined by the mod-maker, user or both
+* To minimize conflict between extensions, it is highly recommended to use a unique one for your mod's custom files.
+* All the methods above can be combined by the mod-maker, user or both.
 
 ## Regular
 Does not enforce priority. To use this, do not follow any of the other methods.
