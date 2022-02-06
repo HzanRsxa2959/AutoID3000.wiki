@@ -148,7 +148,7 @@ The following methods are available as of now for your mod to add Mod Loader sup
 3. [Folder](https://github.com/HzanRsxa2959/AutoID3000/wiki/Home/_edit#folder)
 
 Note(s):
-* Every method enforces priority unless specified other.
+* Every method enforces priority unless specified otherwise.
 * All the methods above can be combined by the mod-maker, user or both
 
 ## Regular
@@ -162,12 +162,14 @@ The files must be inside a folder named "**\_modloader\_**", e.g., with paths su
 
 ## Working
 Before Mod Loader starts, AutoID3000 copies the file **./AutoID3000/AutoID3000ML.dll** to the **./modloader/.data/plugin/gta3** folder if it doesn't exist or is different.
-Then, 
+Then, it generates a list of all files that Mod Loader has found.
+Until the game loads, at which point it stops.
+This list can then be used by any mod through [exports](https://github.com/HzanRsxa2959/AutoID3000/wiki/Home/_edit#exports).
 
 ## Exports
-```const char **getFiles(const char *extension, int *amount)```
-```void getStem(const char *path, char *stem)``` Get stem (filename without extension) from path.
-```void getParent(const char *path, char *parent)``` Get parent path from path.
+* ```const char **getFiles(const char *extension, int *amount)``` Get pointer to and size of array to pointers to paths of all files with given extension. Utilized caching, so there shouldn't too much of an issue with performance.
+* ```getStem(const char *path, char *stem)``` Get stem (filename without extension) from given path.
+* ```getParent(const char *path, char *parent)``` Get parent path from given path.
 
 ## Examples
 ## CLEO
